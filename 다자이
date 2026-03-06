@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>다자이 오사무 | Osamu Dazai</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Noto Serif KR', serif;
+background:#0f0f10;
+color:#e8e8e8;
+line-height:1.7;
+}
+
+header{
+height:70vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)),
+url("https://upload.wikimedia.org/wikipedia/commons/6/6e/Osamu_Dazai.jpg");
+background-size:cover;
+background-position:center;
+}
+
+header h1{
+font-size:56px;
+letter-spacing:4px;
+margin:0;
+}
+
+header p{
+opacity:.8;
+margin-top:10px;
+}
+
+nav{
+position:sticky;
+top:0;
+background:#141414;
+padding:12px;
+text-align:center;
+border-bottom:1px solid #2a2a2a;
+}
+
+nav a{
+color:#ccc;
+margin:0 12px;
+text-decoration:none;
+font-size:14px;
+}
+
+nav a:hover{
+color:white;
+}
+
+.container{
+width:900px;
+max-width:90%;
+margin:auto;
+}
+
+section{
+margin:90px 0;
+}
+
+h2{
+font-size:30px;
+border-left:4px solid #888;
+padding-left:14px;
+margin-bottom:25px;
+}
+
+.timeline{
+border-left:2px solid #444;
+padding-left:20px;
+}
+
+.timeline div{
+margin-bottom:25px;
+}
+
+.timeline span{
+color:#aaa;
+font-size:14px;
+}
+
+.works{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1a1a1a;
+padding:22px;
+border-radius:10px;
+transition:.25s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+background:#222;
+}
+
+.quote{
+font-style:italic;
+font-size:20px;
+margin:20px 0;
+border-left:3px solid #aaa;
+padding-left:16px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+border-top:1px solid #333;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>다자이 오사무</h1>
+<p>Osamu Dazai · 일본 근대 문학을 대표하는 작가</p>
+</header>
+
+<nav>
+<a href="#about">작가 소개</a>
+<a href="#life">생애</a>
+<a href="#works">대표작</a>
+<a href="#quotes">명언</a>
+<a href="#evaluation">평가</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+<h2>작가 소개</h2>
+<p>
+다자이 오사무(1909–1948)는 일본 근대 문학을 대표하는 소설가이다.
+그의 작품은 인간의 내면, 고독, 사회적 소외, 자아의 불안을 중심 주제로 다룬다.
+특히 자전적 요소가 강한 작품들이 많으며 인간의 약함과 모순을 솔직하게 묘사한 문체로 유명하다.
+</p>
+
+<p>
+전후 일본 사회의 혼란과 인간 존재의 불안감을 사실적으로 표현한 작가로 평가되며,
+오늘날에도 젊은 독자들에게 강한 공감을 불러일으키는 작품들을 남겼다.
+</p>
+</section>
+
+<section id="life">
+<h2>생애</h2>
+
+<div class="timeline">
+
+<div>
+<span>1909</span>
+<p>일본 아오모리현의 부유한 지주 가문에서 태어났다.</p>
+</div>
+
+<div>
+<span>1930</span>
+<p>도쿄 제국대학 프랑스 문학과에 입학했으나 학업보다는 문학 활동에 몰두하였다.</p>
+</div>
+
+<div>
+<span>1935</span>
+<p>문학 작품을 발표하며 작가로서 이름을 알리기 시작하였다.</p>
+</div>
+
+<div>
+<span>1947</span>
+<p>소설 「사양」을 발표하며 일본 전후 문학을 대표하는 작가로 자리 잡았다.</p>
+</div>
+
+<div>
+<span>1948</span>
+<p>대표작 「인간 실격」을 발표한 뒤 연인과 함께 도쿄 다마강에서 생을 마감하였다.</p>
+</div>
+
+</div>
+</section>
+
+<section id="works">
+<h2>대표 작품</h2>
+
+<div class="works">
+
+<div class="card">
+<h3>인간 실격</h3>
+<p>
+주인공 요조가 사회 속에서 점점 소외되고 스스로를 인간으로서 실격이라고 느끼게 되는 과정을 그린 소설이다.
+</p>
+</div>
+
+<div class="card">
+<h3>사양</h3>
+<p>
+전후 일본에서 몰락해 가는 귀족 가문의 이야기를 통해 시대의 변화와 인간의 절망을 묘사한 작품이다.
+</p>
+</div>
+
+<div class="card">
+<h3>달려라 메로스</h3>
+<p>
+친구와의 약속을 지키기 위해 목숨을 걸고 달리는 메로스의 이야기로 신뢰와 우정을 주제로 한다.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="quotes">
+<h2>명언</h2>
+
+<div class="quote">
+“부끄럼 많은 생애를 보냈습니다.”
+</div>
+
+<div class="quote">
+“인간은 서로 완전히 이해할 수 없다.”
+</div>
+
+<div class="quote">
+“약한 인간일수록 더 많이 고민한다.”
+</div>
+
+</section>
+
+<section id="evaluation">
+<h2>문학적 평가</h2>
+
+<p>
+다자이 오사무는 일본 전후 문학을 대표하는 작가 중 한 명으로 평가된다.
+그의 작품은 인간의 약함과 내면의 갈등을 사실적으로 묘사하며 많은 독자들에게 깊은 공감을 준다.
+</p>
+
+<p>
+특히 「인간 실격」은 일본 현대 문학에서 가장 널리 읽히는 작품 중 하나로
+세계 여러 나라에서 번역되어 지속적으로 읽히고 있다.
+</p>
+
+</section>
+
+</div>
+
+<footer>
+Osamu Dazai Literature Page
+</footer>
+
+</body>
+</html>
